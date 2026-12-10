@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Downhill Ski Run</title>
+    <link rel="icon" href="assets/favicon.ico">
+    <link href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/webapp.css">
+    <script src="js/webapp.js" defer></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light" id="mainNav" aria-label="Main navigation">
+        <div class="container px-4 px-lg-5">
+            <a class="navbar-brand" href="index.html">Home Page</a>
+            <a class="navbar-brand" href="FromScratch.html">Skiing</a>
+            <a class="navbar-brand" href="webapp.html" aria-current="page">Web App</a>
+        </div>
+    </nav>
+
+    <header class="masthead mb-4" style="background-image: url('assets/img/MTN3.jpeg')">
+        <div class="container position-relative px-4 px-lg-5">
+            <div class="row gx-4 gx-lg-5 justify-content-center">
+                <div class="col-md-10 col-lg-8 col-xl-7">
+                    <div class="site-heading">
+                        <h1>Downhill Ski Run</h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="game container px-4 px-lg-5 pb-5">
+        <div class="row gx-4 gx-lg-5 justify-content-center">
+            <div class="col-md-10 col-lg-8 col-xl-7">
+                <p id="instructions">Dodge trees and rocks as the slope gets faster. Steer with ← and →, A and D, or the buttons below.</p>
+                <div class="game-bar">
+                    <p id="status" role="status">Ready to ski.</p>
+                    <button class="btn btn-primary" id="start" type="button">Start run</button>
+                </div>
+                <p id="distance">Distance: 0 m</p>
+                <canvas id="arena" width="720" height="480" tabindex="0" aria-label="Downhill Ski Run playfield" aria-describedby="instructions">This game requires canvas support.</canvas>
+                <div class="direction-pad" role="group" aria-label="Steering controls">
+                    <button class="btn btn-outline-secondary" type="button" data-direction="left" aria-label="Steer left">←</button>
+                    <button class="btn btn-outline-secondary" type="button" data-direction="right" aria-label="Steer right">→</button>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skiing Basics</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <link href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css" />
+    <link href="css/styles.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/FromScratch.css">
+</head>
+<body class="skiing-page">
+    <nav class="navbar navbar-expand-lg navbar-light" id="mainNav" aria-label="Main navigation">
+        <div class="container px-4 px-lg-5">
+            <a class="navbar-brand" href="index.html">Home Page</a>
+            <a class="navbar-brand" href="FromScratch.html" aria-current="page">Skiing</a>
+            <a class="navbar-brand" href="webapp.html">Web App</a>
+        </div>
+    </nav>
+
+    <header class="masthead skiing-masthead">
+        <div class="container position-relative px-4 px-lg-5">
+            <div class="row gx-4 gx-lg-5 justify-content-center">
+                <div class="col-md-10 col-lg-8 col-xl-7">
+                    <div class="site-heading">
+                        <h1>Skiing Basics</h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="skiing-content container px-4 px-lg-5 pb-5">
+        <div class="row gx-4 gx-lg-5 justify-content-center">
+            <div class="col-md-10 col-lg-8 col-xl-7">
+                <nav class="section-nav" aria-label="On this page">
+                    <ul>
+                        <li><a href="#skiing-tips">Skiing tips</a></li>
+                        <li><a href="#skiing-photo">Photo</a></li>
+                        <li><a href="#skiing-video">Video</a></li>
+                        <li><a href="#skiing-statistics">Snowfall statistics</a></li>
+                    </ul>
+                </nav>
+
+                <h2 id="skiing-tips">Skiing Tips</h2>
+                <ul class="skiing-tips">
+                    <li><strong>Gear:</strong> Bring skis, boots, a helmet, goggles, and warm layers.</li>
+                    <li><strong>Terrain:</strong> Start on a gentle beginner slope while you learn to stop and turn.</li>
+                    <li><strong>Technique:</strong> Keep your knees slightly bent and look where you want to go.</li>
+                    <li><strong>Trail etiquette:</strong> Give skiers downhill of you plenty of room.</li>
+                </ul>
+
+                <figure id="skiing-photo">
+                    <img
+                        src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bryce_Bennett_%28USA%29_-_Bormio_-_Alpine_skiing_at_the_2026_Winter_Olympics_%E2%80%93_Men%27s_downhill_-_06.jpg/960px-Bryce_Bennett_%28USA%29_-_Bormio_-_Alpine_skiing_at_the_2026_Winter_Olympics_%E2%80%93_Men%27s_downhill_-_06.jpg"
+                        alt="Bryce Bennett racing downhill on skis in Bormio"
+                        width="960"
+                        height="640">
+                    <figcaption>
+                        <a href="https://commons.wikimedia.org/wiki/File:Bryce_Bennett_(USA)_-_Bormio_-_Alpine_skiing_at_the_2026_Winter_Olympics_%E2%80%93_Men%27s_downhill_-_06.jpg">Downhill skiing photo by Dispe, Wikimedia Commons</a>
+                    </figcaption>
+                </figure>
+
+                <h2 class="video-heading" id="skiing-video">How to Ski</h2>
+                <iframe
+                    src="https://www.youtube.com/embed/n-UBie4Ioqo"
+                    title="How to Ski: What You Need to Know for Your First Day | REI"
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen></iframe>
+                <p class="video-link"><a href="https://www.youtube.com/watch?v=n-UBie4Ioqo">Watch on YouTube</a></p>
+
+            </div>
+            <div class="col-12">
+                <section class="skiing-statistics" aria-labelledby="skiing-statistics">
+                    <h2 id="skiing-statistics">Snowfall at Ski Resorts</h2>
+                    <p>Which week tends to bring the most powder? Greg Emmerich’s Tableau chart compares historical average weekly snowfall across ski resorts using data from OnTheSnow.</p>
+                    <iframe
+                        class="tableau-chart"
+                        src="https://public.tableau.com/views/TopSkiResorts/BestWeek?:embed=yes&amp;:showVizHome=no"
+                        title="Interactive Tableau chart comparing average weekly snowfall at ski resorts"
+                        loading="lazy"
+                        allowfullscreen></iframe>
+                    <p class="video-link"><a href="https://public.tableau.com/app/profile/greg.emmerich/viz/TopSkiResorts/BestWeek">Explore on Tableau Public</a></p>
+                </section>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
